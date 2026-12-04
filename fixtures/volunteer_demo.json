@@ -1,0 +1,29 @@
+{
+  "projects": {
+    "P001": {
+      "name": "Volunteer data cleanup",
+      "required_hours_per_week": 8,
+      "sample_scores": {"V001": 95, "V002": 80}
+    }
+  },
+  "volunteers": {
+    "V001": {
+      "name": "Alice",
+      "skills": ["Python", "SQL"],
+      "skill_status": "verified",
+      "hours_per_week": 12
+    },
+    "V002": {
+      "name": "Emma",
+      "skills": ["Python", "SQL"],
+      "skill_status": "self_reported",
+      "hours_per_week": 10
+    },
+    "V003": {
+      "name": "Carol",
+      "skills": ["SQL"],
+      "skill_status": "self_reported",
+      "hours_per_week": 6
+    }
+  }
+}
